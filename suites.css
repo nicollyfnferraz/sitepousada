@@ -1,0 +1,353 @@
+/*
+ * CSS - style.css
+ * Estilização para a Página POUSADA.
+ */
+
+/* Reset básico e tipografia */
+body {
+    font-family: 'Times New Roman', Times, serif; 
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+    color: #1a1a1a;
+}
+
+/* --- CABEÇALHO E NAVEGAÇÃO (NOVO ESTILO) --- */
+
+header.dark-header {
+    text-align: center;
+    padding: 20px 0;
+    /* COR DE FUNDO #21325E */
+    background-color: #21325E; 
+    border-bottom: none;
+    color: white; 
+}
+
+header.dark-header h1.logo {
+    font-size: 30px;
+    font-weight: normal;
+    margin: 0;
+    line-height: 1;
+    color: white; 
+}
+
+header.dark-header h1.logo small {
+    display: block;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 5px;
+}
+
+header.dark-header nav {
+    margin-top: 15px;
+}
+
+header.dark-header nav a {
+    font-family: 'Tahoma', sans-serif; 
+    text-decoration: none;
+    color: white; 
+    margin: 0 15px;
+    padding: 5px 0;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+header.dark-header nav a:hover, header.dark-header nav a.active {
+    font-weight: bold;
+    border-bottom: 2px solid white; 
+}
+
+article.main-banner {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+article.main-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- SEÇÃO 1: IMAGEM PRINCIPAL --- */
+
+article.hero-pool-pousada {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+article.hero-pool-pousada img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #fff;
+}
+
+/* topo azul */
+.topo {
+    background: #0a2c66;
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* título central */
+.titulo {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 26px;
+}
+
+/* imagem principal */
+.imagem-principal img {
+    width: 70%;
+    display: block;
+    margin: 20px auto;
+    border-radius: 4px;
+}
+
+/* três imagens */
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.galeria img {
+    width: 25%;
+    border-radius: 4px;
+}
+
+/* texto + reserva lado a lado */
+.conteudo {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 30px auto;
+}
+
+/* texto */
+.texto {
+    width: 60%;
+}
+
+.texto h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.texto p {
+    line-height: 22px;
+}
+
+/* área reserva */
+.reserva {
+    width: 30%;
+    text-align: center;
+    border-left: 3px solid #0a2c66;
+    padding-left: 20px;
+}
+
+.preco {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    background: #0a2c66;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* título central */
+.titulo {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 26px;
+}
+
+/* imagem principal */
+.imagem-principal img {
+    width: 70%;
+    display: block;
+    margin: 20px auto;
+    border-radius: 4px;
+}
+
+/* três imagens */
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.galeria img {
+    width: 25%;
+    border-radius: 4px;
+}
+
+/* texto + reserva lado a lado */
+.conteudo {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 30px auto;
+}
+
+/* texto */
+.texto {
+    width: 60%;
+}
+
+.texto h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.texto p {
+    line-height: 22px;
+}
+
+/* área reserva */
+.reserva {
+    width: 30%;
+    text-align: center;
+    border-left: 3px solid #0a2c66;
+    padding-left: 20px;
+}
+
+.preco {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    background: #0a2c66;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+
+/* --- RODAPÉ (NOVO ESTILO) --- */
+
+footer.dark-footer {
+    background-color: #073763; /* Cor azul escuro da imagem */
+    color: white;
+    padding: 30px 20px;
+    font-size: 14px;
+}
+
+article.footer-info {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start;
+    padding-bottom: 20px;
+}
+
+address {
+    font-style: normal;
+    margin: 0;
+    line-height: 1.6;
+    text-align: left;
+    flex-basis: 70%; 
+}
+
+address p {
+    margin: 0;
+}
+
+address strong {
+    display: block; 
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: normal; 
+}
+
+figure.footer-logo {
+    align-self: flex-start; 
+    margin: 0;
+}
+
+figure.footer-logo img {
+    width: 120px; 
+    height: auto;
+}
+
+article.footer-copyright {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 20px;
+    /* Linha horizontal sutil acima do texto de copyright, separando-o do bloco de infos */
+    border-top: 1px solid rgba(255, 255, 255, 0.2); 
+}
+
+article.footer-copyright p {
+    margin: 0;
+}
+
+/* --- RESPONSIVIDADE (MOBILE) --- */
+@media (max-width: 768px) {
+    /* Bloco Azul de Descrição */
+    article.description-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    article.description-content h1.logo {
+        margin-right: 0;
+        margin-bottom: 20px;
+        width: auto;
+    }
+
+    p.description-text {
+        border-left: none;
+        padding-left: 0;
+        border-top: 2px solid white;
+        padding-top: 20px;
+    }
+
+    /* Rodapé */
+    footer.dark-footer article.footer-info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    footer.dark-footer address {
+        text-align: center;
+        margin-bottom: 20px;
+        flex-basis: 100%;
+    }
+
+    footer.dark-footer figure.footer-logo {
+        align-self: center; 
+    }
+    
+    /* Ajuste de margem */
+    footer.dark-footer address strong:first-child {
+        margin-top: 0;
+    }
+}

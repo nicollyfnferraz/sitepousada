@@ -1,0 +1,338 @@
+body {
+    font-family: 'Times New Roman', Times, serif; 
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+    color: #1a1a1a;
+}
+
+h2.page-title {
+    font-family: 'Garamond', serif;
+    font-size: 28px;
+    text-align: center;
+    color: #073763; 
+    margin: 40px 0 20px;
+    font-weight: normal;
+}
+
+button.reserve-button {
+    background-color: #073763;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+    display: block;
+    width: 300px;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+article.hero-pool {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+article.hero-pool img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #21325E; 
+    border-bottom: none; 
+    color: white; 
+}
+
+h1.logo {
+    font-family: 'Garamond', serif; 
+    font-size: 30px;
+    font-weight: normal;
+    margin: 0;
+    line-height: 1;
+    color: white; 
+}
+
+h1.logo small {
+    display: block;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 5px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    font-family: 'Tahoma', sans-serif; 
+    text-decoration: none;
+    color: white; 
+    margin: 0 15px;
+    padding: 5px 0;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+nav a:hover,
+nav a.active {
+    font-weight: bold;
+    border-bottom: 2px solid white; 
+}
+
+article.main-banner {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+article.main-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+article.hero-pool-pousada {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+article.hero-pool-pousada img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Avaliações --- */
+
+section.reviews {
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+    margin: 20px auto;
+    max-width: 900px;
+}
+
+article.review-logos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+figure.review-item {
+    display: block;
+    width: 100px; 
+    margin: 0;
+    text-align: center;
+}
+
+figure.review-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* --- Galeria --- */
+
+section.gallery-highlight {
+    max-width: 900px;
+    margin: 0 auto 50px;
+    padding: 0 20px;
+}
+
+article.main-images {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+article.main-images figure {
+    margin: 10px 0;
+    overflow: hidden;
+    border-radius: 10px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+article.main-images figure.pool-day, 
+article.main-images figure.pool-night {
+    width: 48%;
+}
+
+article.main-images figure.gazebo {
+    width: 100%;
+    max-width: 48%;
+    margin: 10px auto;
+}
+
+article.main-images img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Bloco de descrição --- */
+
+section.description-block {
+    background-color: #073763;
+    color: white;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+article.description-content {
+    display: flex;
+    max-width: 900px;
+    width: 100%;
+}
+
+article.description-content h1.logo {
+    font-size: 36px;
+    margin-right: 50px;
+    flex-shrink: 0;
+    width: 250px;
+    color: white; 
+}
+
+p.description-text {
+    border-left: 2px solid white; 
+    padding-left: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    text-align: justify;
+}
+
+@media (max-width: 768px) {
+    article.main-images figure.pool-day, 
+    article.main-images figure.pool-night,
+    article.main-images figure.gazebo {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    article.description-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    article.description-content h1.logo {
+        margin-right: 0;
+        margin-bottom: 20px;
+        width: auto;
+    }
+
+    p.description-text {
+        border-left: none;
+        padding-left: 0;
+        border-top: 2px solid white;
+        padding-top: 20px;
+    }
+}
+
+/* --- Rodapé --- */
+
+footer {
+    background-color: #073763; 
+    color: white;
+    padding: 30px 20px;
+    font-size: 14px;
+}
+
+article.footer-info {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+figure.footer-logo {
+    align-self: flex-start; 
+    margin: 0;
+}
+
+figure.footer-logo img {
+    width: 350px; 
+    height: auto;
+}
+
+address {
+    font-style: normal;
+    margin: 0;
+    line-height: 1.6;
+    text-align: left;
+    flex-basis: 70%; 
+}
+
+address p {
+    margin: 0;
+}
+
+address strong {
+    display: block; 
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: normal; 
+}
+
+article.footer-copyright {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2); 
+}
+
+article.footer-copyright p {
+    margin: 0;
+}
+
+/* --- Responsivo Rodapé --- */
+
+@media (max-width: 768px) {
+    article.footer-info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    address {
+        text-align: center;
+        margin-bottom: 20px;
+        flex-basis: 100%;
+    }
+
+    figure.footer-logo {
+        align-self: center; 
+    }
+
+    address strong:first-child {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    footer.dark-footer figure.footer-logo img {
+        width: 60vw;
+        max-width: 200px; 
+    }
+}
